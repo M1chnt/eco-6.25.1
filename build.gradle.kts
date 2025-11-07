@@ -89,8 +89,8 @@ allprojects {
         compileOnly("org.jetbrains:annotations:23.0.0")
 
         // Test
-        testImplementation("org.junit.jupiter:junit-jupiter-api:5.8.2")
-        testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.8.2")
+        testImplementation("org.junit.jupiter:junit-jupiter-api:6.0.1")
+        testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:6.0.1")
         
         // Adventure
         compileOnly("net.kyori:adventure-api:4.9.3")
